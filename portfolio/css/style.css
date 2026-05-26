@@ -1,0 +1,779 @@
+/* 기본 스타일 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #0f5bff;
+    --secondary-color: #0b3ab2;
+    --accent-color: #7c5cff;
+    --muted: #6b7280;
+    --text-color: #0f172a;
+    --light-bg: #fbfdff;
+    --card-bg: #ffffff;
+    --white: #ffffff;
+    --border-color: #e6eefc;
+}
+
+body {
+    font-family: Inter, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--white);
+}
+
+/* 컨테이너 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 네비게이션 */
+.navbar {
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 18px rgba(12, 40, 80, 0.06);
+    position: sticky;
+    top: 12px;
+    z-index: 120;
+    margin: 12px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: -0.5px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-menu a {
+    color: var(--muted);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+/* 소개 섹션 */
+.hero {
+    padding: 120px 0;
+    /* apply semi-transparent white + blur to the entire hero band */
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 18px rgba(12,40,80,0.06);
+}
+
+/* inner container should be transparent when hero itself carries the background */
+.hero .container {
+    background: transparent;
+    padding: 0 20px; /* rely on global container padding */
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    font-weight: 800;
+    color: var(--text-color);
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.hero .subtitle {
+    font-size: 28px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.hero .description {
+    font-size: 18px;
+    color: var(--light-text);
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--primary-color);
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+}
+
+/* 경력 섹션 */
+.experience {
+    padding: 100px 0;
+}
+
+.experience h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 100%;
+    background-color: var(--border-color);
+}
+
+.timeline-item {
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.timeline-item:nth-child(odd) {
+    margin-left: 0;
+    margin-right: auto;
+    padding-right: 50%;
+    text-align: right;
+}
+
+.timeline-item:nth-child(even) {
+    margin-left: auto;
+    margin-right: 0;
+    padding-left: 50%;
+    text-align: left;
+}
+
+.timeline-date {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.timeline-content {
+    background-color: var(--card-bg);
+    padding: 28px 34px;
+    border-radius: 12px;
+    border-left: 4px solid rgba(15,91,255,0.12);
+    box-shadow: 0 8px 30px rgba(12,44,99,0.04);
+}
+
+.timeline-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+.project-detail {
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.project-detail:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.project-detail h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.project-period {
+    font-size: 13px;
+    color: var(--light-text);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.project-detail > p {
+    font-size: 14px;
+    color: var(--text-color);
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.sub-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sub-list li {
+    font-size: 13px;
+    color: var(--text-color);
+    margin-bottom: 6px;
+    padding-left: 18px;
+    position: relative;
+}
+
+.sub-list li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.timeline-content .company {
+    font-size: 14px;
+    color: var(--light-text);
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.timeline-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.timeline-content li {
+    font-size: 14px;
+    color: var(--light-text);
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline-content li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* 스킬 섹션 */
+.skills {
+    padding: 100px 0;
+    background-color: rgba(255,255,255,0.7);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 18px rgba(12,40,80,0.06);
+}
+.skills .container {
+    background: transparent;
+    box-shadow: none;
+}
+
+.skills h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.skill-category h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.skill-category ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-category li {
+    font-size: 15px;
+    color: var(--text-color);
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+    padding-left: 15px;
+}
+
+.skill-category li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.skill-category li:last-child {
+    border-bottom: none;
+}
+
+/* 프로젝트 섹션 */
+.projects {
+    padding: 100px 0;
+}
+
+.projects h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: linear-gradient(180deg, var(--card-bg), #fbfdff);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 28px;
+    transition: all 0.36s cubic-bezier(.2,.9,.2,1);
+    position: relative;
+    transform-style: preserve-3d;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    border-color: rgba(15,91,255,0.14);
+    box-shadow: 0 30px 60px rgba(12,44,99,0.08);
+    transform: translateY(-10px) rotateX(1deg);
+}
+
+.project-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.project-tech {
+    font-size: 12px;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.project-description {
+    font-size: 14px;
+    color: var(--light-text);
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.project-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-highlights span {
+    font-size: 12px;
+    color: var(--secondary-color);
+    background-color: rgba(15,91,255,0.06);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.project-card .project-tech {
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.project-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 12px;
+    pointer-events: none;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.01));
+}
+
+.project-actions {
+    margin-top: auto;
+    padding-top: 18px;
+    text-align: right;
+}
+
+.project-cta {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.project-cta:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Ripple effect */
+.project-cta {
+    position: relative;
+    overflow: hidden;
+}
+.project-cta .ripple {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    background: rgba(255,255,255,0.25);
+    animation: ripple 0.6s linear;
+    pointer-events: none;
+}
+
+@keyframes ripple {
+    to { transform: scale(4); opacity: 0; }
+}
+
+/* 연락처 섹션 */
+.contact {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: var(--white);
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.contact-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: var(--white);
+    transform: translateY(-2px);
+}
+
+.contact-link .icon {
+    font-size: 18px;
+}
+
+/* 푸터 */
+footer {
+    background-color: var(--text-color);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+    opacity: 0.8;
+}
+
+/* 반응형 디자인 */
+
+/* 태블릿 (~1024px) */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 90px 0;
+    }
+
+    .experience,
+    .skills,
+    .projects {
+        padding: 80px 0;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero .subtitle {
+        font-size: 24px;
+    }
+}
+
+/* 모바일/소형 태블릿 (~768px) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .nav-menu a {
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero .subtitle {
+        font-size: 20px;
+    }
+
+    .hero .description {
+        font-size: 15px;
+    }
+
+    .experience,
+    .skills,
+    .projects {
+        padding: 60px 0;
+    }
+
+    .experience h2,
+    .skills h2,
+    .projects h2 {
+        font-size: 30px;
+        margin-bottom: 36px;
+    }
+
+    .timeline::before {
+        display: none;
+    }
+
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even) {
+        padding: 0;
+        margin: 0;
+        text-align: left;
+    }
+
+    .timeline-item {
+        margin-bottom: 28px;
+    }
+
+    .timeline-content {
+        padding: 22px 22px;
+        margin-bottom: 0;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+
+    .project-card h3 {
+        font-size: 18px;
+    }
+
+    .project-cta {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .contact-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .contact-link {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* 소형 모바일 (~480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 14px;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        height: auto;
+        padding: 14px 14px;
+        gap: 10px;
+    }
+
+    .nav-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero .subtitle {
+        font-size: 18px;
+    }
+
+    .hero .description {
+        font-size: 14px;
+    }
+
+    .cta-button {
+        padding: 12px 26px;
+        font-size: 14px;
+    }
+
+    .experience,
+    .skills,
+    .projects {
+        padding: 50px 0;
+    }
+
+    .experience h2,
+    .skills h2,
+    .projects h2,
+    .contact h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    .timeline-content {
+        padding: 18px 18px;
+    }
+
+    .project-card {
+        padding: 18px;
+    }
+
+    .project-highlights span {
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+}
+
+/* 터치 기기: 3D 틸트 호버 효과 제거 */
+@media (hover: none) {
+    .project-card:hover {
+        transform: none;
+        box-shadow: 0 10px 25px rgba(12,44,99,0.06);
+    }
+
+    .project-cta:hover {
+        transform: none;
+    }
+
+    .cta-button:hover {
+        transform: none;
+    }
+}
+
+/* Background animated canvas */
+#bg-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0; /* behind textual content; containers use z-index:10 */
+    pointer-events: none;
+    mix-blend-mode: normal;
+    opacity: 0.9;
+    background: transparent;
+}
+
+/* ensure main content sits above canvas */
+.container {
+    position: relative;
+    z-index: 10;
+}

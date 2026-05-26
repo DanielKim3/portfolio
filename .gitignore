@@ -1,0 +1,29 @@
+# 비밀 파일
+.env
+.env.*
+credentials.json
+token.json
+
+# Claude Code 로컬 설정
+.claude/settings.local.json
+
+# 작업 공간 / 임시 파일
+.tmp/
+*.log
+
+# OS 생성 파일
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE / 에디터
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 의존성 / 빌드 결과물
+node_modules/
+dist/
+build/

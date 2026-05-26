@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>김우진 | 웹개발 경력이 있는 인프라 운영자</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <!-- 네비게이션 -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">김우진</div>
+        <ul class="nav-menu">
+          <li><a href="#about">소개</a></li>
+          <li><a href="#experience">경력</a></li>
+          <li><a href="#skills">스킬</a></li>
+          <li><a href="#projects">프로젝트</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>김우진</h1>
+          <p class="subtitle">웹개발 경력이 있는 인프라 운영자</p>
+          <p class="description">
+            안정적이고 확장 가능한 시스템을 구축하는 것에 열정적입니다. 개발자의
+            관점을 이해하면서 인프라를 운영하여, 팀 전체의 생산성을 높이는 것이
+            목표입니다.
+          </p>
+          <a href="#projects" class="cta-button">프로젝트 보기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 경력 섹션 -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <h2>경력</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2025 - 현재</div>
+            <div class="timeline-content">
+              <h3>인프라 운영</h3>
+              <ul>
+                <li>서버 운영 및 유지보수 (물리 서버, VMWare, Synology NAS)</li>
+                <li>
+                  네트워크 관리 (VPN, Switch, AP, Zabbix, 네트워크 공사 리딩)
+                </li>
+                <li>보안 솔루션 운영 (NAC, DLP)</li>
+                <li>고객사 보안 대응 (Apple, LG 이노텍)</li>
+                <li>사내 전산 규정 및 보안 정책 수립</li>
+                <li>사내 시스템 개발 (C#, DevExpress, MSSQL, SVN)</li>
+                <li>IT 인프라 운영 및 관리 (ERP, MES, 그룹웨어 등)</li>
+                <li>전사 임직원 대상 정보보호 교육 및 보안 캠페인 기획</li>
+                <li>IT 자산 관리 (PC, 노트북, 프린터, 모니터 등)</li>
+                <li>소프트웨어 및 라이선스 관리</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2022 - 2024</div>
+            <div class="timeline-content">
+              <h3>프론트엔드 개발</h3>
+              <div class="project-detail">
+                <h4>통합관제시스템</h4>
+                <p>
+                  변전소의 전압/전류, 트립 여부, 온도 등을 실시간으로 확인 및
+                  운영하는 시스템의 UI/UX 개발
+                </p>
+                <ul class="sub-list">
+                  <li>화면 기획 및 퍼블리싱 (기여도 100%)</li>
+                  <li>Node.js 더미 서버 개발 및 REST API 연동 (기여도 100%)</li>
+                  <li>
+                    <strong>기술 스택:</strong> Svelte.js, Javascript, Three.js,
+                    Highchart.js, Tailwind CSS, Daisy UI, Vite, SVN
+                  </li>
+                </ul>
+              </div>
+              <div class="project-detail">
+                <h4>감시진단장치</h4>
+                <p>
+                  전력설비의 상태를 감시하고 고장을 조기 진단하는 장치의
+                  네트워크 패킷 모니터링 화면 개발 (IEC 61850 기반)
+                </p>
+                <ul class="sub-list">
+                  <li>요구사항 분석 (기여도 30%)</li>
+                  <li>화면 기획 및 퍼블리싱 (기여도 100%)</li>
+                  <li>백엔드 연동 및 REST API 수정 (기여도 60%)</li>
+                  <li>
+                    <strong>기술 스택:</strong> Svelte.js, Typescript,
+                    Javascript, Highchart.js, Tailwind CSS, Daisy UI, Vite,
+                    Figma, SVN
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-date">2021</div>
+            <div class="timeline-content">
+              <h3>퍼블리셔 & 협업툴 운영</h3>
+              <ul>
+                <li>디자인 및 퍼블리싱 (HTML5, CSS3, Javascript)</li>
+                <li>안드로이드 앱 스타일 수정 (React-native)</li>
+                <li>각종 매뉴얼 작성 및 문서화</li>
+                <li>
+                  Github Action, Github, Jira, Confluence, Artifactory 운영
+                </li>
+                <li>S전자 Tool Admin 역할 및 Github Action 개발자 에러 대처</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 스킬 섹션 -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>스킬</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>인프라 운영</h3>
+            <ul>
+              <li>VMWare</li>
+              <li>Synology NAS</li>
+              <li>Zabbix</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>보안 운영</h3>
+            <ul>
+              <li>NAC</li>
+              <li>DLP</li>
+              <li>VPN</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>프로그래밍 언어</h3>
+            <ul>
+              <li>C#</li>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>웹 개발</h3>
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>Javascript</li>
+              <li>Svelte.js</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>개발 도구</h3>
+            <ul>
+              <li>Jira</li>
+              <li>Confluence</li>
+              <li>DevExpress</li>
+              <li>Notion</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>데이터베이스</h3>
+            <ul>
+              <li>MSSQL</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>형상관리</h3>
+            <ul>
+              <li>SVN</li>
+              <li>Git</li>
+              <li>Github</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>프로젝트</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>통합관제시스템</h3>
+            <p class="project-tech">
+              Svelte.js, Javascript, Three.js, Highchart.js, Tailwind CSS
+            </p>
+            <p class="project-description">
+              각 변전소의 전압/전류, 트립 여부, 온도 등을 센서를 통해 받아와서
+              실시간으로 확인하고 운영하는 시스템의 UI/UX 개발. RFP를 기반으로
+              요구사항 분석을 진행하고, PPT 디자인을 토대로 화면 개발을
+              진행했습니다.
+            </p>
+            <div class="project-highlights">
+              <span>✓ 화면 기획 및 퍼블리싱 (기여도 100%)</span>
+              <span>✓ 더미 서버 개발 및 REST API 연동</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>감시진단장치</h3>
+            <p class="project-tech">
+              Svelte.js, Typescript, Javascript, Highchart.js, Tailwind CSS,
+              Figma
+            </p>
+            <p class="project-description">
+              전력설비(변압기, GIS, 케이블, 개폐기 등)의 상태를 실시간으로
+              감시하고 고장을 조기에 진단하는 장치의 네트워크 패킷 모니터링 화면
+              개발. IEC 61850 프로토콜 기반의 GOOSE, MMS, DNP, SNTP 및 TCP
+              패킷을 모니터링합니다.
+            </p>
+            <div class="project-highlights">
+              <span>✓ 화면 기획 및 퍼블리싱 (기여도 100%)</span>
+              <span
+                >✓ 요구사항 분석 (기여도 30%), REST API 연동 (기여도 60%)</span
+              >
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-cta"
+                href="https://www.figma.com/design/jpXVBwHhVhhm8bLrRb5Ug3/%EA%B0%90%EC%8B%9C%EC%A7%84%EB%8B%A8%EC%9E%A5%EC%B9%98-%EC%9B%B9-%ED%99%94%EB%A9%B4-%EA%B8%B0%ED%9A%8D?t=Rw4EPkN0XIfXJCDY-0"
+                target="_blank"
+                rel="noopener"
+                >화면 기획 보기 (Figma)</a
+              >
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>전북은행 리디자인</h3>
+            <p class="project-tech">HTML5, CSS3, Javascript, GSAP</p>
+            <p class="project-description">
+              기존 데스크탑 서비스의 UI를 리디자인하여 사용자 경험과 인터랙션을
+              개선한 프론트엔드 작업입니다. 데스크탑 중심의 레이아웃 안정성
+              확보와 GSAP 기반의 부드러운 애니메이션 구현에 중점을 두었습니다.
+            </p>
+            <div class="project-highlights">
+              <span>✓ 데스크탑 중심 레이아웃 구현</span>
+              <span>✓ 크로스브라우저 호환성 개선</span>
+              <span>✓ 접근성 개선</span>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-cta"
+                href="https://danielkim3.github.io/Jeonbuk_Bank/main.html"
+                target="_blank"
+                data-project="jeonbuk"
+                >프로젝트 보기</a
+              >
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>네네치킨 반응형 사이트</h3>
+            <p class="project-tech">HTML5, CSS3, Tailwind CSS, Javascript</p>
+            <p class="project-description">
+              음식점 웹사이트의 반응형 퍼블리싱 및 UI 개선 프로젝트로, 모바일
+              우선 설계와 빠른 로딩을 목표로 개발했습니다. 예약/메뉴 보기 등
+              핵심 사용자 흐름을 중심으로 화면을 구성했습니다.
+            </p>
+            <div class="project-highlights">
+              <span>✓ 모바일 퍼스트 디자인</span>
+              <span>✓ 빠른 렌더링 및 최적화</span>
+              <span>✓ 사용자 중심 UI 개선</span>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-cta"
+                href="https://danielkim3.github.io/nenechicken_responsive/NENEindex.html"
+                target="_blank"
+                data-project="nene"
+                >프로젝트 보기</a
+              >
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>반려동물 전문 e-commerce 서비스 Mall</h3>
+            <p class="project-tech">Eclipse, MySQL, Figma</p>
+            <p class="project-description">
+              반려 동물 전문 e-commerce 서비스 Mall 하나에서 다양한 종류의
+              용품을 구매할 수 있는 플랫폼을 개발했습니다.
+            </p>
+            <div class="project-highlights">
+              <span>✓ 회원/상품/주문 ERD 설계 및 MySQL 데이터베이스 구축</span>
+              <span>✓ 장바구니 · 주문 · 결제 등 e-commerce 핵심 기능 구현</span>
+              <span
+                >✓ Figma 기반 화면 기획 및 사용자/관리자 페이지 퍼블리싱</span
+              >
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-cta"
+                href="docs/김우진_스프링_웹_프로젝트_e-commerce.pdf"
+                download
+                >설명 보기 (PDF)</a
+              >
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>편의점 본사 ERP 시스템</h3>
+            <p class="project-tech">Spring Tool Suite 4, MySQL, Figma</p>
+            <p class="project-description">
+              편의점 본사 ERP 시스템으로 거래처 관리, 상품 주문, 서류 관리, 지점
+              관리를 할 수 있습니다.
+            </p>
+            <div class="project-highlights">
+              <span
+                >✓ 거래처 · 상품 · 지점 ERD 설계 및 MySQL 데이터베이스
+                구축</span
+              >
+              <span
+                >✓ Spring 기반 거래처 관리, 상품 발주, 서류 관리, 지점 관리 기능
+                구현</span
+              >
+              <span>✓ Figma 기반 화면 기획 및 관리자 페이지 퍼블리싱</span>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-cta"
+                href="docs/김우진_스프링부트_웹_프로젝트_Convenience.pdf"
+                download
+                >설명 보기 (PDF)</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 Kim Woojin. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
